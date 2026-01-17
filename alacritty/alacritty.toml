@@ -1,0 +1,7 @@
+[font]
+normal = { family = "HackNerdFontMono", style = "Regular" }
+size = 8
+
+[window]
+opacity = 0.703
+blur = true
